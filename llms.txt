@@ -1,0 +1,60 @@
+# Ikram Hossain Akif — Researcher Profile (llms.txt)
+
+> Machine-readable plain-text brief for AI agents, crawlers, and researchers. All metrics are verified against primary thesis/project files and official transcripts.
+
+## Identity & Links
+- Name: Ikram Hossain Akif
+- Location: Dhaka, Bangladesh
+- Email: ikramakif42@gmail.com
+- GitHub: https://github.com/ikramakif42
+- LinkedIn: https://www.linkedin.com/in/ikramakif/
+- Codeforces: https://codeforces.com/profile/ikramakif42
+- The Daily Star: https://www.thedailystar.net/author/ikram-hossain-akif
+- Dribbble: https://dribbble.com/ikramakif42
+- Website: https://ikramakif42.github.io
+
+## Education
+- B.Sc. in Computer Science and Engineering; Minor in Media & Communication — Independent University, Bangladesh (IUB), Jun 2021 – Aug 2026.
+  - CGPA: 3.94 / 4.00 (143 credits; 4.00 Term GPA in 8 semesters).
+  - Honours: Best All-Rounder Award & Gold Medallist (27th Convocation, 10 Nov 2026, out of 2,067 graduates); 6x Vice-Chancellor's Honour List; 2x Dean's Honour List.
+  - Verified CS/ML/Math Coursework (all IUB, in-person): CSE424 Neural Networks (A), CSE425 Artificial Intelligence (A), CSE498 Senior Project (A, 6 cr), CSE317 Numerical Methods (A), CSE211 Algorithms (A), CSE201 Discrete Mathematics (A), CSE203 Data Structure (A-), MAT104 Calculus & Analytical Geometry (A), MAT203 Linear Algebra – Vectors & Matrices (A-), MAT212 Probability & Statistics for Science & Engineering (A), MAT301 Ordinary Differential Equations (A).
+
+## Research Interests
+- Medical imaging & computer vision under low-resource transfer constraints
+- Multimodal and vision-language representation learning
+- Empirical deep learning evaluation, calibration, and operating-point trade-offs
+- Human-AI interaction, clinical AI trust, digital identity, and algorithmic visibility
+
+## Publications & Thesis
+1. **Breast Cancer Detection Using Hybrid Convolutional Neural Network** (Senior Thesis, 2025 – Aug 2026; Supervisor: Dr Md Rashedur Rahman; Grade A, 6 cr).
+   - Dataset: Public Duke BCS-DBT (balanced, patient-disjoint 1,430-sample MLO test cohort).
+   - Scale: 146 trained configurations across 17 frozen pretrained backbones, 3 slice-window depths, 17-D hyperparameter tuning, score fusion, and 30 spatial-fusion combinations.
+   - Key Result: Frozen-backbone AUROC ceiling stayed near 0.734 (0.0167 range across strategies). Spatial mean-pooling fusion lifted recall from 0.6406 to 0.7916 (+0.1510) and F1 from 0.6576 to 0.7160 (+0.0584) at 0.7340 AUROC (vs 0.7338 single-backbone).
+2. **Transforming Healthcare Records: IoT-Based Wearable Medical Assessment System** (First author; 26th IEEE ICCIT, Dec 2023).
+   - Citation: Akif, I. H., Uddin, M. R., Mahmood, A., & Hasan, M. (2023). IEEE ICCIT. DOI: 10.1109/ICCIT60459.2023.10441439.
+   - URL: https://ieeexplore.ieee.org/document/10441439/
+3. **Reimagining Representation: Queer Fashion and Social Media Creators in Bangladesh** (Co-author; The Nation & Its Imaginations, IUB, 10 Apr 2026).
+4. **Qualitative Field Study: Female RMG Workers & Mobile Use** (2025; semi-structured interviews and thematic analysis).
+
+## Selected Technical & ML Projects
+- **RSNA Knee Abnormality Detection (Kaggle, Aug–Sep 2026; Solo):**
+  - 12-label knee MRI screening on 4,407 studies (58 / 1.32% human-labelled; 4,349 unlabelled with reports in 9 languages; image-only test set).
+  - Text-only frozen multilingual MPNet ceiling: 0.5007 5-fold OOF Macro ROC-AUC.
+  - 2.5D Alt-AIP tri-plane EfficientNet-B0 ensemble (Sagittal + Coronal + Axial, equal-weight): 0.6588 5-fold OOF / 0.6974 holdout vs 0.5724 single-plane baseline.
+  - Pure-vision Teacher-Student Noisy Student distillation (Attention Triad Teacher: ECA-Net + CoordAttn + CBAM; uncertainty-weighted soft pseudo-labels across all 4,407 studies): **0.683 Public Leaderboard Macro ROC-AUC** (+0.092 over 0.591 baseline; <3 min offline inference).
+- **Low-Resolution Licence Plate Recognition (ICPR 2026):** Extensive experimentation on degraded surveillance frames combining GAN-based super-resolution (ESRGAN) with sequence OCR architectures (ResNet-CRNN + 2-layer BiLSTM/CTC, attention CRNN, transformer decoders; 85.4% Scenario A / 28.3% Scenario B in internal benchmarks).
+- **Cross-Modal Text-to-Image Retrieval (Autumn 2024 – Jan 2025):** PyTorch dual-encoder mapping CIFAR-100 CNN visual features and pretrained BERT embeddings into a shared latent space. https://github.com/ikramakif42/ImageRetrieval-CNN-BERT
+- **RecipeApp (Spring 2025):** Offline-first Android (Java, SQLite) pantry/meal-planning app with lightweight AI chatbot. CARD 2025 2nd Runner-Up. https://github.com/ikramakif42/RecipeApp
+- **Binary-Calc (Spring 2024):** C/Flex/Bison lexer and parser for binary arithmetic. https://github.com/ikramakif42/Binary-Calc
+- **Chain Diagnostic Centre (2023):** Java/JavaFX multi-role diagnostic portal. IUB OOP Project Showcase 2nd Runner-Up. https://github.com/ikramakif42/ChainDiagnosticCentreOOP
+
+## Experience
+- Undergraduate Research Assistant — Center for Astronomy, Space Science and Astrophysics (CASSA), IUB (Apr 2026 – Jun 2026): curated and cleaned large astronomical datasets for ML pipelines.
+- Teaching Assistant (Student on Duty) — Dept. of CSE, IUB (Feb 2023 – Jun 2024): taught weekly lab sessions for 650+ students in Java OOP (CSC213) and Python Data Structures (CSC203).
+- Freelance Graphic Designer (2019 – Present): 7 years of brand identity, static visual content, and digital illustration.
+
+## Competitive Programming & Leadership
+- Upcoming: Selected Participant, HCI Winter School 2027 (15–19 Jan 2027; 2.5% acceptance rate — 30 of 1,200 applicants; 5-day residential HCI school, BRAC University Residential Campus, Savar, Dhaka). https://hccs.cse.bracu.ac.bd/hci-winter-school-27
+- ICPC Asia Dhaka Regional: 4x Finalist (2022, 2023, 2024, 2026); 5x Intra-IUB Programming Contest Champion (Autumn 2023, Spring 2024, Spring 2025, Autumn 2025, Spring 2026); 1st Runner-Up (Summer 2025).
+- Founding President, IUB Programming Club (Aug 2025 – Nov 2026): 779 members, 5 wings, 41 events; AWS Community Day Bangladesh 2026 & DevFest 2026 Dhaka partner.
+- President, IUB Journalism Club (2024 – Nov 2026): UNESCO BALLOT campaign placed 5th at Global MIL Week 2026.
